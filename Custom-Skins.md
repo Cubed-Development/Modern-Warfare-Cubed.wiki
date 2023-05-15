@@ -1,4 +1,4 @@
-## We now have Custom Skins available from v0.1-Dev-12
+## Custom Skins
 First thing's first, **how do we use it?**<br>
 This will depend on whether you're on Singleplayer or Multiplayer.
 <br><br>
