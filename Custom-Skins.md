@@ -1,7 +1,7 @@
 ## Custom Skins
 First thing's first, **how do we use it?**<br>
 This will depend on whether you're on Singleplayer or Multiplayer.<br>
-**<!>** Ensure your custom skins are 600px x 600px in size, and that they're `.png` files! **<!>**
+**<!>** Ensure your custom skins are images that fit in a 1:1 ratio (size of the image doesn't matter), and that they're `.png` files! **<!>**
 <br><br>
 
 ### Singleplayer Use
