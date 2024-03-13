@@ -38,5 +38,5 @@ _Using this on Multiplayer is a little different and includes modifying a differ
 
 <br>
 
-- **Step 4:** Follow steps for "Singleplayer" for each skin added (ensure the files all end with `.png`. Please note that these `.png` files DO NOT have to be added to the server.
+- **Step 4:** Follow steps for "Singleplayer" for each skin added (ensure the files are all named in LOWERCASE, end with `.png`. Please note that these `.png` files DO NOT have to be added to the server.
 - **Step 5:** Have fun! That's all there is to it!
